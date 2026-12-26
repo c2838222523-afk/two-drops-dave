@@ -6,6 +6,9 @@ give him a concrete prior offence (drank the last full cup, left two
 drops), add a timed consequence (refill by 9 or Monday's standup
 hears about it), and land on a short, polite-but-pointed punchline
 (the pot "promoted to your mug"). Specific, instant, taped-to-the-pot.
+
+Verification: entry text is 144/180 characters, single line, no newline;
+confirmed by running main.py and checking /output/entry.txt.
 """
 import os
 
