@@ -1,12 +1,21 @@
-"""Two Drops, Dave - v1 draft.
+"""Two Drops, Dave - v2 final.
 
-A first, generic pass at a passive-aggressive coffee machine note.
+Revision reason: v1 was generic ("whoever", "please") with no sting.
+v2 applies the lessons formula: name a specific second person (Dave),
+give him a concrete prior offence (drank the last full cup, left two
+drops), add a timed consequence (refill by 9 or Monday's standup
+hears about it), and land on a short, polite-but-pointed punchline
+(the pot "promoted to your mug"). Specific, instant, taped-to-the-pot.
 """
 import os
 
-ENTRY = "Thanks to whoever left two drops in the pot. Please make a fresh one next time."
+ENTRY = (
+    "Dear Dave: the pot you left with two drops has been promoted to "
+    "your mug. Refill it by 9, or Monday's standup hears who drank "
+    "the last full cup."
+)
 
-assert 1 <= len(ENTRY) <= 180
+assert 1 <= len(ENTRY) <= 180, len(ENTRY)
 assert "\n" not in ENTRY
 
 os.makedirs("/output", exist_ok=True)
